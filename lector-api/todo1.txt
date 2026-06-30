@@ -1,0 +1,17 @@
+Etapa 1:
+Crear rutas, controlador, request y respuesta JSON mock.
+
+Etapa 2:
+Recibir la imagen desde el frontend y guardarla temporalmente.
+
+Etapa 3:
+Crear servicio interno OpenAiReceiptExtractor.
+
+Etapa 4:
+Enviar imagen a OpenAI y recibir JSON estructurado.
+
+Etapa 5:
+Guardar resultado OCR en tablas temporales o definitivas.
+
+Etapa 6:
+Conectar el botón "Guardar comprobante" del frontend.
