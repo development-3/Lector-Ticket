@@ -1,0 +1,67 @@
+1. Abrir la app desde el celular
+2. Escanear o subir una imagen del ticket/factura
+3. Mostrar vista previa de la imagen
+4. Simular el análisis
+5. Mostrar los datos detectados en un formulario editable
+6. Permitir corregir
+7. Confirmar la carga
+
+Estructura general de pantallas
+
+Yo lo dividiría en estas 5 pantallas o secciones:
+
+1. Inicio / Nueva carga
+2. Captura de comprobante
+3. Vista previa
+4. Procesando
+5. Revisión y corrección de datos
+
+3. Vista previa de imagen
+
+Después de sacar o subir la foto, mostramos una vista previa.
+
+Contenido:
+
+Vista previa del comprobante
+
+[Imagen del ticket]
+
+[Usar esta imagen]
+[Tomar otra foto]
+
+Componentes del frontend
+
+Separaría mentalmente el trabajo así:
+
+1. Layout base
+2. Botón de captura/subida
+3. Preview de imagen
+4. Loading de análisis
+5. Formulario comercio
+6. Formulario comprobante
+7. Lista editable de productos
+8. Bloque de totales
+9. Bloque de advertencias
+10. Acciones finales
+
+Resultado esperado del primer frontend
+
+Al terminar esta primera parte deberíamos poder probar esto desde el celular:
+
+Abrir la web
+↓
+Tocar "Escanear comprobante"
+↓
+Sacar foto del ticket
+↓
+Ver preview
+↓
+Tocar "Analizar"
+↓
+Ver datos simulados
+↓
+Editar productos y totales
+↓
+Tocar "Guardar"
+↓
+Ver el JSON final
