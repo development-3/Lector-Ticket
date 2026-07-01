@@ -1,0 +1,16 @@
+Fase 1 - Backend mock
+Crear rutas, controlador,
+validacion de imagen,
+almacenamiento temporal
+y respuesta mock.
+Frontend conectado al
+backend recibiendo JSON
+falso.
+No usar IA real todavia.
+
+Backend A - API y validaciones
+Rutas, controlador, requests,
+respuestas JSON, validacion de
+imagen y CORS.
+POST /ocr y /ocr/confirmar
+funcionando con mock.

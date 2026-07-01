@@ -1,0 +1,18 @@
+Fase 2 - Persistencia
+OCR
+Crear tablas
+comprobantes_ocr y
+comprobantes_ocr_items.
+Guardar imagen, datos y
+estados.
+Registro OCR creado y
+consultable.
+No convertir todavia a
+compra real.
+
+Backend B - Base de datos OCR
+Migraciones, modelos, estados,
+guardado de imagen y respuesta
+cruda.
+Registros OCR e items persistidos
+correctamente.
